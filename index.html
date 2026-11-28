@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nsereko Kayongo Julius</title>
+<meta name="description" content="Nsereko Kayongo Julius — Senior Software Engineer in Kampala. Full-stack web apps and Odoo ERP systems for healthcare, finance, retail and manufacturing.">
+<meta name="theme-color" content="#0E1A17">
+<meta property="og:title" content="Nsereko Kayongo Julius — Software Engineer & Odoo ERP Specialist">
+<meta property="og:description" content="Full-stack engineer building Odoo ERP, hospital systems and integrations from Kampala, Uganda.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F7A66'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='800' font-size='26' text-anchor='middle' fill='%23F2B33D'%3ENK%3C/text%3E%3C/svg%3E">
+<style>
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(assets/fonts/BricolageGrotesque-0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(assets/fonts/BricolageGrotesque-0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(assets/fonts/BricolageGrotesque-0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/HankenGrotesk-1.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/HankenGrotesk-1.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/fonts/HankenGrotesk-1.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/JetBrainsMono-2.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/fonts/JetBrainsMono-2.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Layout: one column of "modules" — each section is a module on the same rail, the hero shows a live module install. */
+:root{
+  --paper:#F2F5F2; --surface:#FFFFFF; --ink:#10201C; --muted:#56675F; --line:#D6DED8;
+  --accent:#0F7A66; --accent-ink:#FFFFFF; --sun:#E9A23B; --code-bg:#0E1A17; --code-fg:#D7E6E0;
+  --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body:"Hanken Grotesk", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --radius:14px; --wrap:1120px;
+  --shadow:0 1px 2px rgb(16 32 28 / .06), 0 12px 32px -12px rgb(16 32 28 / .18);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0C1513; --surface:#121E1B; --ink:#E4EDE9; --muted:#8FA39B; --line:#22332E;
+    --accent:#3CC4A3; --accent-ink:#06120F; --sun:#F2B33D; --code-bg:#08100E; --code-fg:#CFE3DB;
+    --shadow:0 1px 2px rgb(0 0 0 / .3), 0 16px 40px -16px rgb(0 0 0 / .6);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0C1513; --surface:#121E1B; --ink:#E4EDE9; --muted:#8FA39B; --line:#22332E;
+  --accent:#3CC4A3; --accent-ink:#06120F; --sun:#F2B33D; --code-bg:#08100E; --code-fg:#CFE3DB;
+  --shadow:0 1px 2px rgb(0 0 0 / .3), 0 16px 40px -16px rgb(0 0 0 / .6);
+  color-scheme:dark;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font:400 1.0625rem/1.65 var(--body);
+  -webkit-font-smoothing:antialiased; overflow-x:hidden;
+  transition:background-color .4s ease,color .4s ease;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.02em}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px, env(safe-area-inset-left, 0px));padding-right:max(20px, env(safe-area-inset-right, 0px))}
+.mono{font-family:var(--mono)}
+.label{font:600 .75rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+
+/* ---------- background grid ---------- */
+body::after{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:56px 56px;opacity:.35;
+  mask-image:radial-gradient(ellipse 80% 60% at 70% 0%,#000 10%,transparent 70%);
+  -webkit-mask-image:radial-gradient(ellipse 80% 60% at 70% 0%,#000 10%,transparent 70%);
+}
+
+/* ---------- nav ---------- */
+.nav{
+  position:sticky;top:0;z-index:50;
+  padding-top:env(safe-area-inset-top,0px);
+  background:color-mix(in srgb,var(--paper) 78%,transparent);
+  backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);
+  border-bottom:1px solid transparent;transition:border-color .3s;
+}
+.nav.scrolled{border-bottom-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 1.05rem/1 var(--display)}
+.brand-mark{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--accent);color:var(--sun);font:800 .85rem/1 var(--display);letter-spacing:.02em}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0}
+.nav-links a{position:relative;display:block;padding:8px 12px;font-weight:500;font-size:.95rem;text-decoration:none;color:var(--muted);transition:color .2s}
+.nav-links a::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.nav-links a:hover,.nav-links a.active{color:var(--ink)}
+.nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
+.nav-tools{display:flex;align-items:center;gap:8px}
+.icon-btn{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:transform .2s,border-color .2s}
+.icon-btn:hover{border-color:var(--accent);transform:translateY(-1px)}
+.icon-btn svg{width:18px;height:18px}
+.theme-btn .moon{display:none}
+:root[data-theme="dark"] .theme-btn .sun{display:none}
+:root[data-theme="dark"] .theme-btn .moon{display:block}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .theme-btn .sun{display:none}
+  :root:not([data-theme="light"]) .theme-btn .moon{display:block}
+}
+.menu-btn{display:none}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:12px;font:600 .98rem/1 var(--body);text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background-color .2s,border-color .2s}
+.btn svg{width:18px;height:18px;transition:transform .2s}
+.btn-primary{background:var(--accent);color:var(--accent-ink);box-shadow:0 8px 24px -10px var(--accent)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px var(--accent)}
+.btn-primary:hover svg{transform:translateX(3px)}
+.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--ink);transform:translateY(-2px)}
+
+/* ---------- hero ---------- */
+.hero{padding-block:clamp(48px,8vw,96px) clamp(40px,6vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,5vw,72px);align-items:center}
+.hero-copy{min-width:0;display:flex;flex-direction:column;gap:24px}
+.status{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;padding:7px 14px 7px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:.85rem;color:var(--muted)}
+.status i{width:9px;height:9px;border-radius:50%;background:#22B07D;box-shadow:0 0 0 0 #22B07D;animation:ping 2.2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgb(34 176 125 / .6)}80%,100%{box-shadow:0 0 0 10px rgb(34 176 125 / 0)}}
+.hero h1{font-size:clamp(2.6rem,6.4vw,5.1rem);font-weight:800;letter-spacing:-.035em}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line span{display:inline-block}
+.hero h1 .hl{color:var(--accent);position:relative}
+.hero h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.14em;background:var(--sun);opacity:.55;z-index:-1;border-radius:3px;transform-origin:left}
+.role{font:600 clamp(1.05rem,2vw,1.3rem)/1.4 var(--display);color:var(--ink)}
+.role .rot{color:var(--accent);display:inline-block;min-width:1ch}
+.role .caret{display:inline-block;width:2px;height:1.05em;background:var(--accent);vertical-align:-.15em;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lede{color:var(--muted);max-width:56ch;font-size:1.08rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.socials{display:flex;gap:18px;flex-wrap:wrap;font-size:.92rem;color:var(--muted)}
+.socials a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;transition:color .2s}
+.socials a:hover{color:var(--accent)}
+.socials svg{width:17px;height:17px}
+
+/* portrait + terminal */
+.visual{position:relative;min-width:0;justify-self:center;width:100%;max-width:420px}
+.portrait{
+  position:relative;aspect-ratio:4/5;width:100%;max-width:100%;border-radius:28px;overflow:hidden;
+  background:
+    radial-gradient(circle at 30% 20%,color-mix(in srgb,var(--sun) 55%,transparent),transparent 55%),
+    linear-gradient(160deg,var(--accent),color-mix(in srgb,var(--accent) 45%,var(--code-bg)));
+  box-shadow:var(--shadow);
+}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.portrait .initials{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:10px;text-align:center;color:#fff}
+.portrait .initials b{font:800 clamp(4rem,10vw,6.5rem)/1 var(--display);letter-spacing:-.04em;opacity:.92}
+.portrait .initials small{font:500 .72rem/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;opacity:.75;padding:0 24px}
+.portrait::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .18);pointer-events:none}
+
+.chip-float{position:absolute;display:flex;align-items:center;gap:8px;padding:9px 13px;border-radius:12px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);font:600 .8rem/1 var(--mono);white-space:nowrap;animation:bob 6s ease-in-out infinite}
+.chip-float i{width:8px;height:8px;border-radius:2px;background:var(--sun)}
+.chip-a{top:8%;left:-9%}
+.chip-b{top:38%;right:-8%;animation-delay:-2s}
+.chip-b i{background:var(--accent)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+.terminal{position:absolute;left:-14%;right:6%;bottom:-9%;border-radius:14px;background:var(--code-bg);color:var(--code-fg);box-shadow:0 24px 50px -20px rgb(0 0 0 / .55);border:1px solid rgb(255 255 255 / .06);overflow:hidden;font:400 .74rem/1.65 var(--mono)}
+.terminal header{display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid rgb(255 255 255 / .07)}
+.terminal header i{width:9px;height:9px;border-radius:50%;background:#3a4a45}
+.terminal header i:nth-child(1){background:#E5675B}.terminal header i:nth-child(2){background:#E9B13B}.terminal header i:nth-child(3){background:#3CC47A}
+.terminal header span{margin-left:8px;opacity:.55;font-size:.7rem}
+.terminal pre{margin:0;padding:12px 14px 14px;min-height:9.6em;white-space:pre-wrap;word-break:break-word;font:inherit}
+.t-p{color:#F2B33D}.t-ok{color:#4FD1A5}.t-dim{opacity:.55}
+
+/* ---------- marquee ---------- */
+.marquee{border-block:1px solid var(--line);background:var(--surface);overflow:hidden;padding-block:16px;margin-top:clamp(56px,7vw,88px)}
+.marquee-track{display:flex;gap:44px;width:max-content;animation:scroll 38s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee span{display:inline-flex;align-items:center;gap:44px;font:600 1rem/1 var(--display);color:var(--muted);white-space:nowrap}
+.marquee span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--sun)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section.block{padding-block:clamp(64px,9vw,112px)}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 48px;align-items:end;margin-bottom:clamp(32px,5vw,56px)}
+.sec-head h2{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:800;margin-top:14px}
+.sec-head p{color:var(--muted);max-width:60ch}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);overflow:hidden}
+.stat{padding:28px 24px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.stat:first-child{border-left:0}
+.stat b{font:800 clamp(2.2rem,4.5vw,3.2rem)/1 var(--display);letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:var(--ink)}
+.stat b em{font-style:normal;color:var(--accent)}
+.stat > span{color:var(--muted);font-size:.93rem;line-height:1.45}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:clamp(48px,6vw,72px)}
+.about p{font-size:clamp(1.12rem,1.6vw,1.3rem);line-height:1.6}
+.about p + p{margin-top:18px;color:var(--muted);font-size:1.05rem}
+.industries{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.industries div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 2px;border-bottom:1px solid var(--line);font-weight:600}
+.industries small{font:400 .78rem/1 var(--mono);color:var(--muted);letter-spacing:.04em}
+
+/* experience */
+.timeline{position:relative;display:flex;flex-direction:column;gap:20px}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px 40px;padding:clamp(24px,3vw,36px);border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);transition:border-color .3s,transform .3s,box-shadow .3s}
+.job:hover{border-color:color-mix(in srgb,var(--accent) 50%,var(--line));box-shadow:var(--shadow)}
+.job-meta{display:flex;flex-direction:column;gap:8px}
+.job-meta .when{font:600 .85rem/1.3 var(--mono);color:var(--accent)}
+.job-meta .where{font-size:.9rem;color:var(--muted)}
+.job-meta .now{align-self:flex-start;margin-top:6px;padding:5px 10px;border-radius:999px;font:600 .7rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent)}
+.job h3{font-size:1.45rem;font-weight:700}
+.job .co{color:var(--muted);font-weight:600;font-size:.95rem;margin-top:6px;letter-spacing:.02em}
+.job ul{margin:18px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.job li{position:relative;padding-left:22px;color:var(--ink)}
+.job li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--sun);transform:rotate(45deg)}
+.job li strong{color:var(--accent);font-weight:600}
+.job details{margin-top:14px}
+.job summary{cursor:pointer;display:inline-flex;align-items:center;gap:8px;font:600 .85rem/1 var(--mono);color:var(--accent);list-style:none;padding:8px 0}
+.job summary::-webkit-details-marker{display:none}
+.job summary::before{content:"+";display:grid;place-items:center;width:20px;height:20px;border-radius:6px;border:1px solid currentColor;transition:transform .3s}
+.job details[open] summary::before{content:"−"}
+.job details ul{margin-top:8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tag{padding:6px 11px;border-radius:8px;border:1px solid var(--line);font:500 .78rem/1 var(--mono);color:var(--muted);background:var(--paper)}
+
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.proj{position:relative;display:flex;flex-direction:column;gap:14px;padding:clamp(24px,3vw,34px);border-radius:var(--radius);border:1px solid var(--line);background:var(--surface);overflow:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.proj:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+/* cursor glow — on every card: a tinted spotlight that reveals a grid, like the page background */
+.gl{position:relative;overflow:hidden;isolation:isolate;--gl-tint:color-mix(in srgb,var(--accent) 16%,transparent);--gl-line:color-mix(in srgb,var(--accent) 30%,transparent);--gs:190px}
+.gl > .glow{position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .35s;pointer-events:none;
+  background-image:radial-gradient(circle var(--gs) at var(--mx,50%) var(--my,50%),var(--gl-tint),transparent 75%),linear-gradient(var(--gl-line) 1px,transparent 1px),linear-gradient(90deg,var(--gl-line) 1px,transparent 1px);
+  background-size:auto,28px 28px,28px 28px;
+  -webkit-mask-image:radial-gradient(circle var(--gs) at var(--mx,50%) var(--my,50%),#000 0%,rgb(0 0 0 / .5) 45%,transparent 100%);
+          mask-image:radial-gradient(circle var(--gs) at var(--mx,50%) var(--my,50%),#000 0%,rgb(0 0 0 / .5) 45%,transparent 100%)}
+.gl:hover > .glow{opacity:1}
+.saas.gl,.edu.gl{--gl-tint:rgb(242 179 61 / .14);--gl-line:rgb(242 179 61 / .22);--gs:260px}
+.contact.gl{--gl-tint:rgb(255 255 255 / .16);--gl-line:rgb(255 255 255 / .22);--gs:300px}
+.stat.gl,.cert.gl{--gs:150px}
+
+/* page spotlight: the background grid lights up around the cursor everywhere */
+.spot{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .5s;
+  background-image:linear-gradient(color-mix(in srgb,var(--accent) 38%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--accent) 38%,transparent) 1px,transparent 1px),radial-gradient(circle 240px at var(--px,50%) var(--py,50%),color-mix(in srgb,var(--accent) 7%,transparent),transparent 80%);
+  background-size:56px 56px,56px 56px,auto;
+  -webkit-mask-image:radial-gradient(circle 240px at var(--px,50%) var(--py,50%),#000,transparent 100%);
+          mask-image:radial-gradient(circle 240px at var(--px,50%) var(--py,50%),#000,transparent 100%)}
+.spot.on{opacity:1}
+@media (hover: none){.spot{display:none}}
+.proj > *{position:relative}
+.proj .kind{font:600 .72rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.proj h3{font-size:1.5rem;font-weight:700}
+.proj p{color:var(--muted)}
+.proj .ico{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent)}
+.proj .ico svg{width:24px;height:24px}
+.proj.feature{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;background:linear-gradient(135deg,var(--surface),color-mix(in srgb,var(--accent) 7%,var(--surface)))}
+.proj.feature .txt{display:flex;flex-direction:column;gap:14px}
+.proj.feature h3{font-size:clamp(1.7rem,3vw,2.2rem)}
+.flow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.flow div{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--paper);font-weight:600;font-size:.92rem;transition:transform .25s,border-color .25s}
+.flow div:hover{transform:translateX(4px);border-color:var(--accent)}
+.flow div i{font:600 .68rem/1 var(--mono);color:var(--accent);min-width:2.2em}
+
+/* recent builds */
+.saas{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;padding:clamp(26px,4vw,44px);border-radius:var(--radius);background:var(--code-bg);color:var(--code-fg);margin-bottom:20px}
+.saas .kind{font:600 .72rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--sun)}
+.saas h3{font-size:clamp(1.6rem,3vw,2.2rem);color:#fff;margin-top:14px}
+.saas-copy{min-width:0}
+.saas-copy > p{margin-top:14px;opacity:.82}
+.ticks{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-direction:column;gap:9px}
+.ticks li{position:relative;padding-left:26px;font-size:.96rem}
+.ticks li::before{content:"✓";position:absolute;left:0;color:#4FD1A5;font-weight:700}
+.tenants{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tenants div{padding:16px;border-radius:12px;border:1px solid rgb(255 255 255 / .1);background:rgb(255 255 255 / .04);display:flex;flex-direction:column;gap:4px;transition:transform .25s,border-color .25s}
+.tenants div:hover{transform:translateY(-3px);border-color:#4FD1A5}
+.tenants b{font:700 1.05rem/1.2 var(--display);color:#fff}
+.tenants small{font:400 .75rem/1.3 var(--mono);opacity:.6}
+.tenants .speed{background:rgb(242 179 61 / .12);border-color:rgb(242 179 61 / .35)}
+.tenants .speed b{color:#F2B33D;font-size:1.4rem}
+.mini-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mini{padding:22px;border-radius:12px;border:1px solid var(--line);background:var(--surface);display:flex;flex-direction:column;gap:10px;transition:transform .3s,border-color .3s,box-shadow .3s}
+.mini:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:var(--shadow)}
+.mini .kind{font:600 .68rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.mini h3{font-size:1.18rem;font-weight:700}
+.mini p{color:var(--muted);font-size:.95rem;line-height:1.55}
+@media (max-width: 960px){.saas{grid-template-columns:1fr}.mini-grid{grid-template-columns:1fr 1fr}}
+@media (max-width: 760px){.mini-grid{grid-template-columns:1fr}}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.skill{padding:28px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);display:flex;flex-direction:column;gap:18px}
+.skill h3{font-size:1.2rem;font-weight:700;display:flex;align-items:center;gap:12px}
+.skill h3 i{font:600 .7rem/1 var(--mono);color:var(--accent);padding:5px 7px;border:1px solid var(--line);border-radius:6px;font-style:normal}
+.skill .group{display:flex;flex-direction:column;gap:10px}
+.skill .group > span{font:600 .72rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips b{font-weight:500;font-size:.86rem;padding:6px 11px;border-radius:999px;background:var(--paper);border:1px solid var(--line);transition:background-color .2s,color .2s,border-color .2s}
+.chips b:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.versions{display:flex;align-items:flex-end;gap:5px;height:54px;padding-top:4px}
+.versions i{flex:1;border-radius:4px 4px 0 0;background:color-mix(in srgb,var(--accent) 30%,transparent);position:relative;transform-origin:bottom;font-style:normal}
+.versions i:last-child{background:var(--accent)}
+.versions i::after{content:attr(data-v);position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);font:500 .62rem/1 var(--mono);color:var(--muted)}
+.versions-wrap{padding-bottom:18px}
+
+/* creds */
+.creds{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px}
+.edu{padding:clamp(26px,3vw,36px);border-radius:var(--radius);background:var(--code-bg);color:var(--code-fg);display:flex;flex-direction:column;gap:16px;position:relative;overflow:hidden}
+.edu .label{color:var(--sun)}
+.edu h3{font-size:1.6rem;color:#fff}
+.edu p{opacity:.8}
+.edu .honor{align-self:flex-start;padding:8px 12px;border-radius:10px;background:rgb(242 179 61 / .14);color:var(--sun);font:600 .78rem/1.2 var(--mono)}
+.edu .fyp{border-top:1px solid rgb(255 255 255 / .1);padding-top:16px;font-size:.95rem}
+.edu .fyp span{display:block;font:600 .7rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-bottom:8px}
+.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start}
+.cert{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:12px;border:1px solid var(--line);background:var(--surface);transition:border-color .25s,transform .25s}
+.cert:hover{border-color:var(--accent);transform:translateY(-3px)}
+.cert .yr{font:600 .75rem/1 var(--mono);color:var(--accent);padding:6px 8px;border-radius:7px;background:color-mix(in srgb,var(--accent) 12%,transparent);flex:none}
+.cert b{display:block;font-weight:600;line-height:1.35}
+.cert small{color:var(--muted);font-size:.84rem}
+.community{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:18px 22px;border:1px dashed var(--line);border-radius:12px;color:var(--muted)}
+.community b{color:var(--ink);font-weight:600}
+.community .dot{width:5px;height:5px;border-radius:50%;background:var(--sun)}
+
+/* contact */
+.contact{position:relative;border-radius:28px;padding:clamp(36px,6vw,72px);background:var(--accent);color:var(--accent-ink);overflow:hidden;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:end}
+.contact::before{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-220px;border-radius:50%;border:70px solid color-mix(in srgb,var(--sun) 45%,transparent);opacity:.6;animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.contact > *{position:relative;min-width:0}
+.contact .label{color:inherit;opacity:.75}
+.contact h2{font-size:clamp(2.2rem,5.4vw,4rem);font-weight:800;margin-top:16px}
+.contact p{margin-top:16px;opacity:.85;max-width:44ch}
+.contact-list{display:flex;flex-direction:column;gap:10px}
+.c-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-radius:14px;background:rgb(255 255 255 / .12);border:1px solid rgb(255 255 255 / .2);text-decoration:none;color:inherit;transition:background-color .2s,transform .2s;min-width:0}
+:root[data-theme="dark"] .c-item{background:rgb(0 0 0 / .12);border-color:rgb(0 0 0 / .18)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .c-item{background:rgb(0 0 0 / .12);border-color:rgb(0 0 0 / .18)}}
+.c-item:hover{transform:translateX(4px)}
+.c-item .k{display:flex;flex-direction:column;gap:3px;min-width:0}
+.c-item small{font:600 .68rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+.c-item span{font-weight:600;overflow-wrap:anywhere}
+.c-item button,.c-item .go{flex:none;border:0;background:rgb(255 255 255 / .2);color:inherit;border-radius:9px;padding:8px 11px;font:600 .75rem/1 var(--mono);cursor:pointer}
+
+footer{padding-block:40px;color:var(--muted);font-size:.88rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140%);padding:12px 18px;border-radius:12px;background:var(--ink);color:var(--paper);font-weight:600;font-size:.9rem;transition:transform .35s cubic-bezier(.2,.8,.2,1),visibility .35s;z-index:80;visibility:hidden}
+.toast.show{transform:translate(-50%,0);visibility:visible}
+
+/* progress bar */
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--sun);transform-origin:left;transform:scaleX(0);z-index:60}
+
+/* ---------- motion ---------- */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+.js .hero h1 .line span{transform:translateY(105%);animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:var(--d,0s)}
+.js .hero .fade{opacity:0;animation:fade .9s ease forwards;animation-delay:var(--d,0s)}
+.js .visual{opacity:0;animation:pop 1.1s cubic-bezier(.2,.8,.2,1) .25s forwards}
+.js .hero h1 .hl::after{transform:scaleX(0);animation:grow .7s ease 1.1s forwards}
+.js .versions i{transform:scaleY(0);transition:transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i) * 70ms)}
+.js .in .versions i,.js .versions.in i{transform:scaleY(1)}
+@keyframes rise{to{transform:none}}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:translateY(30px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes grow{to{transform:scaleX(1)}}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .marquee-track{animation:none}
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 960px){
+  .hero .wrap{grid-template-columns:1fr}
+  .visual{max-width:360px;margin-top:8px;margin-bottom:56px}
+  .sec-head,.about,.creds,.contact{grid-template-columns:1fr}
+  .skills{grid-template-columns:1fr 1fr}
+  .skills .skill:last-child{grid-column:1 / -1}
+  .proj.feature{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat:nth-child(3){border-left:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width: 760px){
+  .menu-btn{display:grid}
+  .nav-links{position:fixed;top:calc(68px + env(safe-area-inset-top,0px));left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:8px max(20px, env(safe-area-inset-right,0px)) 20px max(20px, env(safe-area-inset-left,0px));background:var(--paper);border-bottom:1px solid var(--line);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s}
+  .nav-links.open{opacity:1;transform:none;visibility:visible}
+  .nav-links a{padding:14px 4px;font-size:1.05rem;border-bottom:1px solid var(--line)}
+  .nav-links a::after{display:none}
+  .job{grid-template-columns:1fr;gap:16px}
+  .job-meta{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px 14px}
+  .job-meta .now{margin-top:0}
+  .projects,.skills,.certs{grid-template-columns:1fr}
+  .skills .skill:last-child{grid-column:auto}
+  .chip-a{left:-4%}
+  .chip-b{right:-4%}
+  .terminal{left:-6%;right:-4%}
+}
+@media (max-width: 420px){
+  .stats{grid-template-columns:1fr}
+  .stat{border-left:0;border-top:1px solid var(--line)}
+  .stat:first-child{border-top:0}
+  .flow{grid-template-columns:1fr}
+  .terminal{font-size:.68rem}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="spot" id="spot" aria-hidden="true"></div>
+
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Back to top"><span class="brand-mark">NK</span><span>Julius</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#recent">Recent</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="icon-btn theme-btn" id="themeBtn" aria-label="Switch light or dark theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="status fade" style="--d:.05s"><i></i>Kampala, Uganda · Open to new projects</span>
+        <h1>
+          <span class="line"><span style="--d:.1s">Nsereko Kayongo</span></span>
+          <span class="line"><span style="--d:.22s" class="hl">Julius.</span></span>
+        </h1>
+        <p class="role fade" style="--d:.5s">I build <span class="rot" id="rot">Odoo ERP systems</span><span class="caret" aria-hidden="true"></span></p>
+        <p class="lede fade" style="--d:.65s">Senior Software Engineer with 3+ years shipping full-stack web apps and Odoo ERP for hospitals, retailers, fuel stations and finance teams. I take a business process from the first requirements meeting to a system people use every day.</p>
+        <div class="cta fade" style="--d:.8s">
+          <a class="btn btn-primary" href="#projects">See my work
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="assets/resume.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Download CV</a>
+        </div>
+        <div class="socials fade" style="--d:.95s">
+          <a href="https://github.com/nsereko-kayongo-julius" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+          <a href="mailto:kayongo.julius1@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>kayongo.julius1@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="visual" aria-hidden="false">
+        <div class="portrait">
+          <div class="initials"><b>NKJ</b><small>Photo goes here · assets/photo.jpg</small></div>
+          <!-- YOUR PHOTO: save a portrait (about 800×1000) as assets/photo.jpg and it shows up here automatically. -->
+          <img src="assets/photo.jpg" alt="Portrait of Nsereko Kayongo Julius" onerror="this.remove()">
+        </div>
+        <div class="chip-float chip-a"><i></i>Odoo v12 → v19</div>
+        <div class="chip-float chip-b"><i></i>PostgreSQL</div>
+        <div class="terminal" role="img" aria-label="A terminal upgrading an Odoo hospital module">
+          <header><i></i><i></i><i></i><span>julius@kampala: ~/odoo</span></header>
+          <pre id="term"></pre>
+        </div>
+      </div>
+    </div>
+
+    <div class="marquee" aria-label="Technologies I work with">
+      <div class="marquee-track">
+        <span>Python</span><span>Odoo</span><span>PostgreSQL</span><span>React</span><span>Next.js</span><span>Node.js</span><span>TypeScript</span><span>GraphQL</span><span>Docker</span><span>GitHub Actions</span><span>FastAPI</span><span>Django</span><span>Redis</span><span>AWS</span><span>Nginx</span><span>WSO2</span><span>OAuth2 · JWT</span>
+        <span aria-hidden="true">Python</span><span aria-hidden="true">Odoo</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">React</span><span aria-hidden="true">Next.js</span><span aria-hidden="true">Node.js</span><span aria-hidden="true">TypeScript</span><span aria-hidden="true">GraphQL</span><span aria-hidden="true">Docker</span><span aria-hidden="true">GitHub Actions</span><span aria-hidden="true">FastAPI</span><span aria-hidden="true">Django</span><span aria-hidden="true">Redis</span><span aria-hidden="true">AWS</span><span aria-hidden="true">Nginx</span><span aria-hidden="true">WSO2</span><span aria-hidden="true">OAuth2 · JWT</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="stats reveal">
+        <div class="stat"><b><span data-count="3">3</span><em>+</em></b><span>years building production software</span></div>
+        <div class="stat"><b><span data-count="8">8</span><em>+</em></b><span>Odoo ERP solutions customised and shipped</span></div>
+        <div class="stat"><b><span data-count="35">35</span><em>%</em></b><span>faster apps through PostgreSQL and API tuning</span></div>
+        <div class="stat"><b><span data-count="70">70</span><em>%</em></b><span>less deployment time with CI/CD and Docker</span></div>
+      </div>
+
+      <div class="about">
+        <div class="reveal">
+          <span class="label">About</span>
+          <p style="margin-top:18px">I'm a software engineer from Kampala who likes the part of the job where software meets a real business. A ward round, a fuel shift handover, an insurance claim: I learn how the work is done, then build the system that makes it faster and harder to get wrong.</p>
+          <p>Most days that means Python and Odoo on the back end, PostgreSQL tuned until reports load in seconds, React or Next.js on the front, and clean integrations with payment gateways, insurers, labs and biometric devices. I lead projects end to end and mentor junior developers through code review.</p>
+        </div>
+        <div class="industries reveal" style="--d:.1s">
+          <div>Healthcare <small>hospital ERP</small></div>
+          <div>Finance <small>CRM · accounting</small></div>
+          <div>Retail <small>POS · inventory</small></div>
+          <div>Manufacturing <small>MRP</small></div>
+          <div>Fuel retail <small>multi-branch</small></div>
+          <div>E-commerce <small>Pesapal · logistics</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section class="block" id="experience" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><span class="label">Experience</span><h2>Where I've been shipping.</h2></div>
+        <p>From freelance builds for startups and small businesses to leading hospital ERP rollouts at Native Innovations.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="job reveal">
+          <div class="job-meta">
+            <span class="when">May 2024 — Present</span>
+            <span class="where">Kampala, Uganda</span>
+            <span class="now">Current role</span>
+          </div>
+          <div>
+            <h3>Full-Stack Developer &amp; Odoo ERP Specialist</h3>
+            <div class="co">Native Innovations Co Ltd</div>
+            <ul>
+              <li>Customised and implemented <strong>8+ Odoo ERP solutions</strong> across Sales, Inventory, CRM, Accounting, Manufacturing, Healthcare and HR.</li>
+              <li>Led the technical rollout of <strong>hospital ERP systems</strong> through the full SDLC with Agile delivery and close stakeholder feedback.</li>
+              <li>Improved application performance by <strong>up to 35%</strong> through PostgreSQL administration, SQL optimisation and profiling.</li>
+              <li>Built CI/CD pipelines with GitHub Actions and Docker, cutting deployment time by <strong>about 70%</strong>.</li>
+              <li>Designed REST APIs integrating payment gateways, logistics providers, biometric attendance, insurance platforms and other third parties.</li>
+            </ul>
+            <details>
+              <summary>More from this role</summary>
+              <ul>
+                <li>Built enterprise web apps with React, Next.js, Node.js, Python and GraphQL.</li>
+                <li>Secured backend services with OAuth2 and JWT authentication flows.</li>
+                <li>Used WSO2 API Manager to build mediation logic for SOAP and REST services.</li>
+                <li>Ran API lifecycle management: versioning, monitoring, logging, OpenAPI/Swagger docs and contract testing.</li>
+                <li>Wrote integration runbooks and mentored junior developers through code reviews.</li>
+              </ul>
+            </details>
+            <div class="tags"><span class="tag">Odoo</span><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Docker</span><span class="tag">WSO2</span></div>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-meta">
+            <span class="when">Jan 2021 — Apr 2023</span>
+            <span class="where">Remote · Kampala</span>
+          </div>
+          <div>
+            <h3>Full-Stack Developer &amp; Technology Consultant</h3>
+            <div class="co">Freelance Software Development</div>
+            <ul>
+              <li>Built an appointment scheduling system in React and Node.js for a healthcare provider, cutting admin workload by <strong>65%</strong>.</li>
+              <li>Built a property management platform (React, Express, MongoDB) that automated tenant messages and payments, lifting rent collection by <strong>70%</strong>.</li>
+              <li>Delivered Odoo e-commerce for <strong>5+ small businesses</strong>, raising their online sales by 75% on average.</li>
+              <li>Automated inventory for retail clients: <strong>30% fewer stockouts</strong> and 98% inventory accuracy.</li>
+            </ul>
+            <details>
+              <summary>More from this role</summary>
+              <ul>
+                <li>Built a custom CRM for a financial services firm that improved lead conversion by 25%.</li>
+                <li>Shipped mobile-first web apps for 3 startups and advised them on development standards and stack choices.</li>
+                <li>Ran workshops on React, Node.js and Python for aspiring developers.</li>
+              </ul>
+            </details>
+            <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">Odoo</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="block" id="projects" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><span class="label">Selected work</span><h2>Systems running real businesses.</h2></div>
+        <p>Each of these is in daily use: patients admitted and billed, fuel shifts reconciled, orders paid and shipped.</p>
+      </div>
+
+      <div class="projects">
+        <article class="proj feature reveal">
+          <span class="glow"></span>
+          <div class="txt">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v12M6 12h12"/><rect x="3" y="3" width="18" height="18" rx="4"/></svg></div>
+            <span class="kind">Healthcare · Odoo</span>
+            <h3>Hospital Management System</h3>
+            <p>Led the customisation of an enterprise Odoo HMS that runs a hospital from the front desk to discharge: outpatient and inpatient care, lab, pharmacy, radiology, billing and insurance claims, across more than one branch.</p>
+            <div class="tags" style="margin-top:4px"><span class="tag">Odoo</span><span class="tag">Python</span><span class="tag">OWL</span><span class="tag">PostgreSQL</span><span class="tag">Insurance APIs</span></div>
+          </div>
+          <div class="flow" aria-label="Patient flow covered by the system">
+            <div><i>01</i>Registration &amp; triage</div>
+            <div><i>02</i>OPD consultation</div>
+            <div><i>03</i>Laboratory</div>
+            <div><i>04</i>Radiology</div>
+            <div><i>05</i>Pharmacy</div>
+            <div><i>06</i>IPD admission</div>
+            <div><i>07</i>Billing</div>
+            <div><i>08</i>Insurance claims</div>
+          </div>
+        </article>
+
+        <article class="proj reveal">
+          <span class="glow"></span>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 22V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v17M3 22h12M6 8h6M15 10h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg></div>
+          <span class="kind">Fuel retail · Odoo</span>
+          <h3>Petrol Station Management</h3>
+          <p>Multi-branch fuel retail on Odoo: fuel sales, tank inventory, shift reconciliation, forecourt operations and financial reports, so every station is accountable for every litre.</p>
+          <div class="tags"><span class="tag">Odoo</span><span class="tag">Multi-branch</span><span class="tag">Reporting</span></div>
+        </article>
+
+        <article class="proj reveal" style="--d:.08s">
+          <span class="glow"></span>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L22 7H6"/></svg></div>
+          <span class="kind">Commerce</span>
+          <h3>E-commerce Platform</h3>
+          <p>A scalable online store with Pesapal payments, logistics APIs and live inventory sync, so stock and orders never drift apart.</p>
+          <div class="tags"><span class="tag">Pesapal</span><span class="tag">REST APIs</span><span class="tag">Inventory sync</span></div>
+        </article>
+
+        <article class="proj reveal">
+          <span class="glow"></span>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9h4M7 12h7"/></svg></div>
+          <span class="kind">SMEs · Odoo</span>
+          <h3>POS &amp; ERP for SMEs</h3>
+          <p>Retail point of sale, inventory, accounting and reporting for small and medium businesses, set up so owners see the day's numbers without a spreadsheet.</p>
+          <div class="tags"><span class="tag">Odoo POS</span><span class="tag">Accounting</span><span class="tag">Inventory</span></div>
+        </article>
+
+        <article class="proj reveal" style="--d:.08s">
+          <span class="glow"></span>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M8 14h3"/></svg></div>
+          <span class="kind">Healthcare · React</span>
+          <h3>Appointment Scheduling</h3>
+          <p>A full-stack booking system for a healthcare provider in React and Node.js. Front-desk admin work dropped by 65%.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RECENT BUILDS ================= -->
+  <section class="block" id="recent" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><span class="label">Recently built · Odoo 19</span><h2>Newer work, not yet on the CV.</h2></div>
+        <p>From the last year: a SaaS product of my own, plus integrations and modules I built inside the hospital system and for other clients.</p>
+      </div>
+
+      <div class="saas reveal">
+        <div class="saas-copy">
+          <span class="kind">Product · Multi-tenant SaaS</span>
+          <h3>A one-app business system for Ugandan SMEs</h3>
+          <p>My own Odoo-based SaaS. A shop, restaurant, pharmacy, hotel or WiFi reseller signs up on the website and gets a ready system on its own subdomain. Each business type has a template database, so a new tenant is created in about 4 seconds.</p>
+          <ul class="ticks">
+            <li>Sign-up site with 3-step registration and plan billing</li>
+            <li>Plans paid by Mobile Money prompt (ioTec)</li>
+            <li>Simple one-app shell: sidebar, home tiles, number cards</li>
+            <li>Dockerised, with backups and health checks, behind Apache</li>
+          </ul>
+        </div>
+        <div class="tenants" aria-label="Business types the SaaS supports">
+          <div><b>Shop</b><small>POS · stock</small></div>
+          <div><b>Restaurant</b><small>orders · tables</small></div>
+          <div><b>Pharmacy</b><small>dispensing</small></div>
+          <div><b>Hotel</b><small>rooms · stays</small></div>
+          <div><b>WiFi</b><small>vouchers · agents</small></div>
+          <div class="speed"><b>~4s</b><small>to create a tenant</small></div>
+        </div>
+      </div>
+
+      <div class="mini-grid">
+        <article class="mini reveal"><span class="kind">Tax · URA</span><h3>EFRIS e-invoicing</h3><p>Direct integration with Uganda Revenue Authority's EFRIS for sales and POS, with an offline queue that submits later under the original sale time. Tested against a fake-URA harness I wrote.</p></article>
+        <article class="mini reveal" style="--d:.05s"><span class="kind">Retail · Mobile</span><h3>Phone POS</h3><p>Turns any phone into a till: the camera scans barcodes and receipts print to a Bluetooth printer, with no setup.</p></article>
+        <article class="mini reveal" style="--d:.1s"><span class="kind">Retail · AI</span><h3>Product catalogue</h3><p>Scan a barcode to fill a product from open product data, with an AI background-removal service that cuts out product photos.</p></article>
+        <article class="mini reveal"><span class="kind">Healthcare · Insurance</span><h3>Insurer integrations</h3><p>Invoices sent to insurers as claims through Sanlam and Smart APIs, one set of credentials per hospital branch, with co-pay and exclusions handled on the bill.</p></article>
+        <article class="mini reveal" style="--d:.05s"><span class="kind">Healthcare · Lab</span><h3>Lab system integration</h3><p>Lab requests sent to an external lab system and results returned to the patient record, with test mapping and price checks before anything is sent.</p></article>
+        <article class="mini reveal" style="--d:.1s"><span class="kind">Healthcare · Biometrics</span><h3>Fingerprint patient ID</h3><p>Patients identified by fingerprint through a small local agent and a reader at the desk, plus staff attendance reports built from clock-in punches against shift schedules.</p></article>
+        <article class="mini reveal"><span class="kind">Healthcare · Analytics</span><h3>Hospital dashboards</h3><p>Revenue, operations, turnaround-time and diagnosis reports in fast SQL, scoped per branch, with push and email alerts for staff.</p></article>
+        <article class="mini reveal" style="--d:.05s"><span class="kind">Manufacturing</span><h3>Macadamia processing</h3><p>A factory batch that moves through 12 processing stations, with strict FIFO and one manufacturing order that books every by-product at the end.</p></article>
+        <article class="mini reveal" style="--d:.1s"><span class="kind">Finance · Messaging</span><h3>Dental accounts &amp; SMS</h3><p>A monthly dental cash book with PDF and Excel export that raises the settlement bill automatically, and an SMS gateway connected to Odoo for patient messages and marketing.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section class="block" id="skills" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><span class="label">Toolkit</span><h2>What I work with.</h2></div>
+        <p>Comfortable across the stack, with deep roots in Odoo and the PostgreSQL underneath it.</p>
+      </div>
+
+      <div class="skills">
+        <div class="skill reveal">
+          <h3><i>FS</i>Full-stack</h3>
+          <div class="group"><span>Languages &amp; frameworks</span>
+            <div class="chips"><b>Python</b><b>Django</b><b>FastAPI</b><b>JavaScript</b><b>TypeScript</b><b>Node.js</b><b>Express</b><b>React</b><b>Next.js</b></div></div>
+          <div class="group"><span>Back end &amp; API</span>
+            <div class="chips"><b>REST</b><b>GraphQL</b><b>Microservices</b><b>Socket.io</b><b>OAuth2 / JWT</b></div></div>
+          <div class="group"><span>Databases</span>
+            <div class="chips"><b>PostgreSQL</b><b>MongoDB</b><b>Redis</b><b>SQL tuning</b></div></div>
+        </div>
+
+        <div class="skill reveal" style="--d:.08s">
+          <h3><i>ERP</i>Odoo</h3>
+          <div class="group"><span>Modules</span>
+            <div class="chips"><b>Sales</b><b>CRM</b><b>Inventory</b><b>Accounting</b><b>HR</b><b>Manufacturing</b><b>Projects</b><b>POS</b></div></div>
+          <div class="group"><span>Technical</span>
+            <div class="chips"><b>Custom modules</b><b>OWL</b><b>Workflow automation</b><b>Data migration</b><b>Multi-company</b><b>Multi-tenant SaaS</b><b>Performance</b></div></div>
+          <div class="group"><span>Uganda integrations</span>
+            <div class="chips"><b>URA EFRIS</b><b>Mobile Money</b><b>Pesapal</b><b>SMS gateways</b><b>Insurer APIs</b></div></div>
+          <div class="group versions-wrap"><span>Versions upgraded</span>
+            <div class="versions" aria-label="Odoo versions 12 to 19">
+              <i style="--i:0;height:30%" data-v="12"></i><i style="--i:1;height:40%" data-v="13"></i><i style="--i:2;height:48%" data-v="14"></i><i style="--i:3;height:56%" data-v="15"></i><i style="--i:4;height:64%" data-v="16"></i><i style="--i:5;height:74%" data-v="17"></i><i style="--i:6;height:86%" data-v="18"></i><i style="--i:7;height:100%" data-v="19"></i>
+            </div></div>
+        </div>
+
+        <div class="skill reveal" style="--d:.16s">
+          <h3><i>OPS</i>DevOps &amp; delivery</h3>
+          <div class="group"><span>Tools &amp; practice</span>
+            <div class="chips"><b>Git</b><b>GitHub Actions</b><b>Docker</b><b>CI/CD</b><b>Agile / Scrum</b><b>Jira</b></div></div>
+          <div class="group"><span>Testing</span>
+            <div class="chips"><b>Pytest</b><b>Jest</b><b>TDD</b><b>Contract tests</b></div></div>
+          <div class="group"><span>Infrastructure</span>
+            <div class="chips"><b>AWS</b><b>Linux</b><b>Nginx</b><b>WSO2</b><b>Cloud deploys</b></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION & CERTS ================= -->
+  <section class="block" id="credentials" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><span class="label">Credentials</span><h2>Education &amp; certifications.</h2></div>
+        <p>A software engineering degree, backed by certifications across cloud, data and the JavaScript ecosystem.</p>
+      </div>
+      <div class="creds">
+        <div class="edu reveal">
+          <span class="label">2022 — 2024 · Kampala</span>
+          <h3>BSc Software Engineering</h3>
+          <p>Makerere University</p>
+          <span class="honor">Second Class Upper Honours</span>
+          <div class="fyp"><span>Final year project</span>Implementation of Machine Learning Algorithms in ERP Systems for Predictive Analytics</div>
+          <div class="fyp"><span>Coursework</span>Advanced Database Systems · Software Architecture · Web Application Development · API Design</div>
+        </div>
+        <div class="certs">
+          <div class="cert reveal"><span class="yr">2023</span><div><b>AWS Certified Developer – Associate</b><small>Amazon Web Services</small></div></div>
+          <div class="cert reveal" style="--d:.05s"><span class="yr">2023</span><div><b>MongoDB Certified Developer</b><small>MongoDB</small></div></div>
+          <div class="cert reveal"><span class="yr">2023</span><div><b>React.js Advanced Patterns</b><small>Frontend Masters</small></div></div>
+          <div class="cert reveal" style="--d:.05s"><span class="yr">2022</span><div><b>Professional Python Developer</b><small>Certification</small></div></div>
+          <div class="cert reveal"><span class="yr">2022</span><div><b>Node.js Microservices Architecture</b><small>Udemy</small></div></div>
+          <div class="cert reveal" style="--d:.05s"><span class="yr">2022</span><div><b>Advanced JavaScript &amp; TypeScript</b><small>Certification</small></div></div>
+          <div class="community reveal"><span>Community:</span><b>GDG Kampala</b><span class="dot"></span><b>Odoo Community Association</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="block" id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="contact reveal">
+        <div>
+          <span class="label">Contact</span>
+          <h2>Have a system to build? Let's talk.</h2>
+          <p>An ERP rollout, an integration that keeps failing, or a web app that needs to scale. Send me a note and I'll reply within a day.</p>
+        </div>
+        <div class="contact-list">
+          <div class="c-item"><div class="k"><small>Email</small><span id="emailText">kayongo.julius1@gmail.com</span></div><button type="button" data-copy="kayongo.julius1@gmail.com">Copy</button></div>
+          <div class="c-item"><div class="k"><small>Phone · WhatsApp</small><span>+256 788 201 175</span></div><button type="button" data-copy="+256788201175">Copy</button></div>
+          <a class="c-item" href="https://wa.me/256788201175" target="_blank" rel="noopener"><div class="k"><small>Chat</small><span>Message on WhatsApp</span></div><span class="go">Open ↗</span></a>
+          <a class="c-item" href="https://github.com/nsereko-kayongo-julius" target="_blank" rel="noopener"><div class="k"><small>Code</small><span>github.com/nsereko-kayongo-julius</span></div><span class="go">Open ↗</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Nsereko Kayongo Julius · Kampala, Uganda</span>
+    <span class="mono">Hand-built in plain HTML, CSS &amp; JS</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  root.classList.add('js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* theme */
+  try { var saved = localStorage.getItem('theme'); if (saved) root.setAttribute('data-theme', saved); } catch(e){}
+  document.getElementById('themeBtn').addEventListener('click', function(){
+    var cur = root.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+
+  /* mobile menu */
+  var menuBtn = document.getElementById('menuBtn'), links = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open);
+  });
+  links.addEventListener('click', function(e){ if (e.target.tagName === 'A'){ links.classList.remove('open'); menuBtn.setAttribute('aria-expanded', false); } });
+
+  /* scroll: nav border, progress, active link */
+  var nav = document.getElementById('nav'), bar = document.getElementById('progress');
+  var navAs = Array.prototype.slice.call(links.querySelectorAll('a'));
+  var secs = navAs.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function onScroll(){
+    var y = window.scrollY, h = document.documentElement.scrollHeight - innerHeight;
+    nav.classList.toggle('scrolled', y > 8);
+    bar.style.transform = 'scaleX(' + (h > 0 ? y / h : 0) + ')';
+    var idx = -1;
+    secs.forEach(function(s, i){ if (s && s.getBoundingClientRect().top < innerHeight * .4) idx = i; });
+    navAs.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  /* reveal + counters */
+  function count(el){
+    var end = +el.dataset.count; if (reduce) { el.textContent = end; return; }
+    var t0 = null;
+    function step(t){ if (!t0) t0 = t; var p = Math.min((t - t0) / 1400, 1); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); }
+    el.textContent = 0; requestAnimationFrame(step);
+  }
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (!en.isIntersecting) return;
+        en.target.classList.add('in');
+        en.target.querySelectorAll('[data-count]').forEach(count);
+        io.unobserve(en.target);
+      });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    items.forEach(function(el){ io.observe(el); });
+    document.querySelectorAll('.versions').forEach(function(v){ io.observe(v); });
+  } else { items.forEach(function(el){ el.classList.add('in'); }); }
+  /* safety net: never leave content hidden */
+  setTimeout(function(){ document.querySelectorAll('.reveal:not(.in)').forEach(function(el){ if (el.getBoundingClientRect().top < innerHeight) el.classList.add('in'); }); }, 2500);
+
+  /* rotating role */
+  var roles = ['Odoo ERP systems', 'hospital software', 'full-stack web apps', 'secure API integrations', 'fast PostgreSQL back ends'];
+  var rot = document.getElementById('rot');
+  if (!reduce){
+    var ri = 0, ci = roles[0].length, del = true;
+    (function tick(){
+      var word = roles[ri];
+      if (del){ ci--; if (ci <= 0){ del = false; ri = (ri + 1) % roles.length; } }
+      else { ci++; if (ci >= roles[ri].length){ del = true; rot.textContent = roles[ri]; return setTimeout(tick, 2200); } }
+      rot.textContent = roles[ri].slice(0, Math.max(ci, 0)) || '​';
+      setTimeout(tick, del ? 35 : 70);
+    })();
+    setTimeout(function(){}, 0);
+  }
+
+  /* terminal */
+  var term = document.getElementById('term');
+  var lines = [
+    ['<span class="t-p">$</span> ', 'odoo-bin -d hospital -u hms'],
+    ['<span class="t-dim">', 'INFO  loading 214 modules…</span>'],
+    ['<span class="t-dim">', 'INFO  hms: migrating 3.62 → 3.63</span>'],
+    ['<span class="t-ok">✓ </span>', 'OPD · IPD · Lab · Pharmacy'],
+    ['<span class="t-ok">✓ </span>', 'insurance claims synced'],
+    ['<span class="t-ok">✓ </span>', 'registry ready in 2.1s']
+  ];
+  function render(n, partial){
+    var out = '';
+    for (var i = 0; i < n; i++) out += lines[i][0] + lines[i][1].replace(/<\/span>$/, '') + (lines[i][0].indexOf('t-dim') > -1 ? '</span>' : '') + '\n';
+    if (partial !== undefined){ var L = lines[n]; var txt = L[1].replace(/<\/span>$/, ''); out += L[0] + txt.slice(0, partial) + (L[0].indexOf('t-dim') > -1 ? '</span>' : '') + '<span class="t-p">▍</span>'; }
+    term.innerHTML = out;
+  }
+  if (reduce){ render(lines.length); }
+  else {
+    var li = 0, ch = 0;
+    (function type(){
+      if (li >= lines.length){ return setTimeout(function(){ li = 0; ch = 0; type(); }, 4200); }
+      var txt = lines[li][1].replace(/<\/span>$/, '');
+      if (ch <= txt.length){ render(li, ch); ch++; setTimeout(type, li === 0 ? 45 : 14); }
+      else { li++; ch = 0; render(li); setTimeout(type, li === 1 ? 400 : 260); }
+    })();
+  }
+
+  /* cursor glow follows the mouse on every card */
+  document.querySelectorAll('.proj,.job,.mini,.skill,.cert,.stat,.saas,.edu,.contact').forEach(function(card){
+    card.classList.add('gl');
+    if (!card.querySelector(':scope > .glow')){ var g = document.createElement('span'); g.className = 'glow'; g.setAttribute('aria-hidden','true'); card.prepend(g); }
+    card.addEventListener('pointermove', function(e){
+      var r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+
+  /* page spotlight follows the cursor */
+  var spot = document.getElementById('spot');
+  if (!reduce && matchMedia('(hover: hover)').matches){
+    addEventListener('pointermove', function(e){
+      spot.style.setProperty('--px', e.clientX + 'px'); spot.style.setProperty('--py', e.clientY + 'px');
+      spot.classList.add('on');
+    }, {passive:true});
+    document.addEventListener('pointerleave', function(){ spot.classList.remove('on'); });
+  }
+
+  /* copy buttons */
+  var toast = document.getElementById('toast'), tt;
+  function say(msg){ toast.textContent = msg; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(function(){ toast.classList.remove('show'); }, 1800); }
+  document.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var v = b.dataset.copy;
+      if (navigator.clipboard){ navigator.clipboard.writeText(v).then(function(){ say('Copied ' + v); }, function(){ say(v); }); }
+      else say(v);
+    });
+  });
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
